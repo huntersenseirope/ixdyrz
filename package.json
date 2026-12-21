@@ -1,0 +1,60 @@
+{
+  "name": "robinhood-toolkit",
+  "version": "0.1.0",
+  "description": "A monorepo for building on Robinhood Chain and the Robinhood Crypto Trading API: viem chain SDK, read-only MCP server, signed Crypto API client, runnable examples and 64 build prompts.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "author": "nirholas (https://github.com/nirholas)",
+  "homepage": "https://github.com/nirholas/robinhood-toolkit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/robinhood-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/robinhood-toolkit/issues"
+  },
+  "keywords": [
+    "robinhood",
+    "robinhood-chain",
+    "robinhood-crypto",
+    "robinhood-api",
+    "robinhood-mcp",
+    "arbitrum-orbit",
+    "layer2",
+    "defi",
+    "trading-bot",
+    "algorithmic-trading",
+    "tradingview",
+    "dexscreener",
+    "mcp",
+    "ai-agent",
+    "web3",
+    "viem",
+    "ethereum",
+    "mcp-server",
+    "usdg",
+    "ed25519",
+    "foundry",
+    "claude-code"
+  ],
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "check:headers": "node scripts/check-headers.mjs",
+    "test:packages": "npm test --workspaces --if-present",
+    "test": "npm run check:headers && npm run test:packages"
+  },
+  "dependencies": {
+    "@uniswap/sdk-core": "^7.22.0",
+    "lightweight-charts": "^5.4.0",
+    "viem": "^2.58.13"
+  },
+  "overrides": {
+    "proxy-addr@>=1.1.0 <2.0.8": "^2.0.8"
+  }
+}

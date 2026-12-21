@@ -1,0 +1,26 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+!.env.example
+*.log
+
+# Anything that can hold a private key or signing material — never commit these.
+*.key
+*.pem
+*.keystore
+keystore/
+keystore.json
+*.secret
+secrets.json
+.secrets/
+rh-*.json
+.DS_Store
+.wrangler/
+.vercel/
+out/
+cache/
+broadcast/
+examples/*/.cursor.json

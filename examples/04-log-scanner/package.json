@@ -1,0 +1,20 @@
+{
+  "name": "@robinhood-toolkit/example-log-scanner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scan WETH Transfer events with the adaptive eth_getLogs scanner, then stop and resume from a serialized cursor.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "robinhood-chain": "^0.1.0",
+    "viem": "^2.58.13"
+  },
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  },
+  "author": "nirholas (https://github.com/nirholas)",
+  "license": "UNLICENSED"
+}
